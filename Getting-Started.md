@@ -1,4 +1,3 @@
-# Getting Started
 Here, you will find information on how to get started with BuildME:
 * [Installing as a user](#installing-as-a-user)
 * [Installing as a contributor](#installing-as-a-contributor)
