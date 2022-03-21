@@ -1,15 +1,15 @@
-
-
 The U.S. Department of Energy (DOE) [Prototype Building Models](https://www.energycodes.gov/prototype-building-models), which include 16 commercial building types, a single-family detached house, and a multi-family low-rise apartment building.
 
 ## Currently available archetypes
 ### Commercial archetypes
-The U.S. DOE commercial reference building models are available for three categories:
+The U.S. DOE commercial reference building models are available for different standards/categories:
+- IECC
+- ANSI/ASHRAE/IES Standard 90.1
 - [New construction](https://www.energy.gov/eere/buildings/new-construction-commercial-reference-buildings)
 - [Existing buildings constructed in or after 1980 ("post-1980")](https://www.energy.gov/eere/buildings/existing-commercial-reference-buildings-constructed-or-after-1980)
 - [Existing buildings constructed before 1980 ("pre-1980")](https://www.energy.gov/eere/buildings/existing-commercial-reference-buildings-constructed-1980)
 
-BuildME currently supports [TODO] category.
+BuildME currently supports the [TODO].
 
 | Commercial archetypes  | Floor Area (FT<sup>2</sup>) |Number of floors|Included in BuildME |
 |:--- |---:|---:|:---:|
@@ -31,8 +31,12 @@ BuildME currently supports [TODO] category.
 | High-rise Apartment          |N/A    |N/A | <ul><li>- [ ] </li> |
 | Supermarket                  |45 000 |1 | <ul><li>- [ ] </li> |
 
+These prototypes are further described in:
+- Deru et al. 2011. US Department of Energy commercial reference building models of the national building stock. [https://doi.org/10.2172/1009264
+ ](https://doi.org/10.2172/1009264)
+
 ### Residential archetypes
-The U.S. DOE residential archetypes can be further fragmented based on:
+The U.S. DOE residential IECC archetypes can be further fragmented based on:
 - Heating System Type (electric resistance, gas furnace, oil furnace, heat pump)
 - Foundation Type (slab, crawlspace, heated basement, unheated basement)
 
@@ -43,4 +47,5 @@ BuildME currently supports [TODO] category.
 | Single-family detached | <ul><li>- [ ] Electric resistance </li><li>- [ ] Gas furnace </li><li>- [ ] Oil furnace </li><li>- [ ] Heat pump </li> | <ul><li>- [ ] Slab </li><li>- [ ] Crawlspace </li><li>- [ ] Heated basement </li><li>- [ ] Unheated basement </li>|
 | Multi-family low-rise apartment |  <ul><li>- [ ] Electric resistance </li><li>- [ ] Gas furnace </li><li>- [ ] Oil furnace </li><li>- [ ] Heat pump </li> | <ul><li>- [ ] Slab </li><li>- [ ] Crawlspace </li><li>- [ ] Heated basement </li><li>- [ ] Unheated basement </li>|
 
-
+The residential archetypes are further described in:
+- Kneifel. 2012. Prototype Residential Building Designs for Energy and Sustainability Assessment. [https://doi.org/10.6028/NIST.TN.1765](https://doi.org/10.6028/NIST.TN.1765)
