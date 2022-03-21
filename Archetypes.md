@@ -1,7 +1,7 @@
-The U.S. Department of Energy (DOE) [Prototype Building Models](https://www.energycodes.gov/prototype-building-models), which include 16 commercial building types, a single-family detached house, and a multi-family low-rise apartment building.
+The current BuildME archetypes are derived from the U.S. Department of Energy (DOE) [Prototype Building Models](https://www.energycodes.gov/prototype-building-models), which include 16 commercial building types, a single-family detached house, and a multi-family low-rise apartment building.
 
-## Currently available archetypes
-### Commercial archetypes
+# Currently available archetypes
+## Commercial archetypes
 The U.S. DOE commercial reference building models are available for different standards/categories:
 - IECC
 - ANSI/ASHRAE/IES Standard 90.1
@@ -31,11 +31,15 @@ BuildME currently supports the [TODO].
 | High-rise Apartment          |N/A    |N/A | <ul><li>- [ ] </li> |
 | Supermarket                  |45 000 |1 | <ul><li>- [ ] </li> |
 
-These prototypes are further described in:
+More information on the BuildME archetypes is available here:
+- [large office building](https://github.com/nheeren/BuildME/blob/master/docs/archetypes/Office.md)
+- [residential tower](https://github.com/nheeren/BuildME/blob/master/docs/archetypes/RT/doc_RT.md)
+
+The U.S. DOE prototypes are further described in:
 - Deru et al. 2011. US Department of Energy commercial reference building models of the national building stock. [https://doi.org/10.2172/1009264
  ](https://doi.org/10.2172/1009264)
 
-### Residential archetypes
+## Residential archetypes
 The U.S. DOE residential IECC archetypes can be further fragmented based on:
 - Heating System Type (electric resistance, gas furnace, oil furnace, heat pump)
 - Foundation Type (slab, crawlspace, heated basement, unheated basement)
@@ -49,3 +53,9 @@ BuildME currently supports [TODO] category.
 
 The residential archetypes are further described in:
 - Kneifel. 2012. Prototype Residential Building Designs for Energy and Sustainability Assessment. [https://doi.org/10.6028/NIST.TN.1765](https://doi.org/10.6028/NIST.TN.1765)
+
+# Adapting custom archetypes
+To be compatible with BuildME, custom archetypes must meet [TODO] criterias:
+- The IDF file must be from a [compatible EnergyPlus version](https://github.com/nheeren/BuildME/blob/master/docs/energyplus.md);
+- The archetype must be compatible with one of BuildME's [four energy standards](https://github.com/nheeren/BuildME/blob/master/docs/algorithm.md) ('non-standard', 'standard', 'efficient', 'ZEB').
+- 
